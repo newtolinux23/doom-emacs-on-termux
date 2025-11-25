@@ -1,0 +1,14 @@
+#+TITLE: Doom Emacs Configuration for Termux
+
+This repository contains my personal Doom Emacs configuration for use with Termux on Android.
+
+* Usage
+
+To use this configuration, clone this repository and replace your existing Doom Emacs configuration with the contents of this repository.
+
+#+BEGIN_SRC sh
+git clone https://github.com/newtolinux23/doom-emacs-on-termux.git
+cp -r doom-emacs-on-termux/* ~/.config/doom/
+#+END_SRC
+
+After copying the files, you may need to run `~/.emacs.d/bin/doom sync` to ensure all dependencies are correctly installed.
